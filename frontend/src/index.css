@@ -1,0 +1,10 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Agar aapko margin zero rakhna hai toh bas ye niche add kar dein */
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
