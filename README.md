@@ -8,9 +8,20 @@
 
 A complete, production-grade, and highly responsive Healthcare and Laboratory Information Management System (LIMS) frontend interface designed for **Khyber Medical Lab**. This application provides a seamless, modern user experience for patients and laboratory administrators alike.
 
-🔗 **Live Demo:** [View the Live Deployment on Vercel](https://khybermedicallab.vercel.app) *(Replace this with your actual Vercel link)*
+🔗 **Live Demo:** [View the Live Deployment on Vercel](https://khybermedicallab.vercel.app) 
 
 > **Developed with 💖 by [Rehman-dev288](https://github.com/Rehman-dev288)**
+
+---
+
+## 📖 Project Overview
+
+Khyber Medical Lab is a real-world, industry-grade **Laboratory Information Management System (LIMS)** frontend designed to modernize clinical testing workflows and elevate patient care. 
+
+In the healthcare sector, user trust and interface speed are critical. This application is engineered with a **production-first mindset**, focusing heavily on:
+- **Performance:** Optimized asset loading, smooth Framer Motion transitions, and a highly responsive design system that scales seamlessly from small mobile viewports to large clinical monitors.
+- **State-Driven UI:** Clean separation of concerns with React's Context API to manage complex global states (like authentication, booking schedules, and cart management) without performance bottlenecks.
+- **Component Scalability:** Atomic design principles applied throughout the codebase, making UI elements (like modals, tables, and buttons) highly reusable and easily maintainable.
 
 ---
 
@@ -60,44 +71,51 @@ KhyberMedicalLab/
 │   ├── tailwind.config.js    # Design system configuration
 │   └── vite.config.js        # Build pipeline configuration
 └── README.md                 # Project Documentation
+```
 
 ---
 
 ## 🚀 Local Installation & Setup
+
 Follow these simple steps to spin up the frontend on your local development server:
 
-Prerequisites
-Node.js (v16.x or higher recommended)
+### Prerequisites
+- **Node.js** (v16.x or higher recommended)
+- **npm** (Node Package Manager)
 
-npm (Node Package Manager)
+### Step-by-Step Execution
 
-Step-by-Step Execution
-Clone the Repository
+1. **Clone the Repository**
+   ```bash
+   git clone [https://github.com/Rehman-dev288/KhyberMedicalLab.git](https://github.com/Rehman-dev288/KhyberMedicalLab.git)
+   cd KhyberMedicalLab/frontend
+   ```
 
-Bash
-git clone [https://github.com/Rehman-dev288/KhyberMedicalLab.git](https://github.com/Rehman-dev288/KhyberMedicalLab.git)
-cd KhyberMedicalLab/frontend
-Install Project Dependencies
+2. **Install Project Dependencies**
+   ```bash
+   npm install
+   ```
 
-Bash
-npm install
-Configure Environment Variables
-Create a standard .env file in the root of the frontend/ directory by copying the example provided:
+3. **Configure Environment Variables**
+   Create a standard `.env` file in the root of the `frontend/` directory by copying the example provided:
+   ```bash
+   cp .env.example .env
+   ```
+   Open the newly created `.env` file and update your client-side environment configurations (such as API base URLs or client keys).
 
-Bash
-cp .env.example .env
-Open the newly created .env file and update your client-side environment configurations (such as API base URLs or client keys).
+4. **Launch the Local Server**
+   ```bash
+   npm run dev
+   ```
+   The application will now be running locally at `http://localhost:5173/`.
 
-Launch the Local Server
+---
 
-Bash
-npm run dev
-The application will now be running locally at http://localhost:5173/.
+## 📝 License
+Distributed under the MIT License. See `LICENSE` for more information.
 
-📝 License
-Distributed under the MIT License. See LICENSE for more information.
+---
 
-🔒 Client Privacy Notice
-[!NOTE]
-
-To comply with strict Non-Disclosure Agreements (NDAs) and protect proprietary business logic, the production backend server scripts, secure database architectural schemas, and sensitive cloud configurations have been completely omitted from this public repository. This repository functions exclusively to display the architectural quality, user experience design, and clean-code implementation of the application's frontend core.
+## 🔒 Client Privacy Notice
+> [!NOTE]  
+> To comply with strict Non-Disclosure Agreements (NDAs) and protect proprietary business logic, the production backend server scripts, secure database architectural schemas, and sensitive cloud configurations have been completely omitted from this public repository. This repository functions exclusively to display the architectural quality, user experience design, and clean-code implementation of the application's frontend core.
