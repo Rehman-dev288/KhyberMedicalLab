@@ -8,7 +8,7 @@
 
 A complete, production-grade, and highly responsive Healthcare and Laboratory Information Management System (LIMS) frontend interface designed for **Khyber Medical Lab**. This application provides a seamless, modern user experience for patients and laboratory administrators alike.
 
-🔗 **Live Demo:** [View the Live Deployment on Vercel](https://your-vercel-link-here.vercel.app) *(Replace this with your actual Vercel link)*
+🔗 **Live Demo:** [View the Live Deployment on Vercel](https://khybermedicallab.vercel.app) *(Replace this with your actual Vercel link)*
 
 > **Developed with 💖 by [Rehman-dev288](https://github.com/Rehman-dev288)**
 
